@@ -176,3 +176,9 @@ Shelf & Reel demonstrates the development of a database-driven web application u
 The project provides practical experience in frontend development, backend API implementation, database connectivity, SQL queries, input validation and pagination.
 
 Developed as an internship project at Naviotech Solutions.
+ 
+## Screenshots 
+ 
+![Home page](movie-book-library/screenshots/home.png) 
+ 
+![Search](movie-book-library/screenshots/search.png) 
